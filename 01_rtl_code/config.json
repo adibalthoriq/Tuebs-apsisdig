@@ -1,0 +1,18 @@
+{
+    "DESIGN_NAME": "tiny_cnn_top",
+    "VERILOG_FILES": [
+        "dir::tiny_cnn_top.v"
+    ],
+    "VERILOG_INCLUDE_DIRS": [
+        "dir::."
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 45.0,
+    "FP_CORE_UTIL": 18,
+    "PL_TARGET_DENSITY_PCT": 25,
+    "GRT_ADJUSTMENT": 0.15,
+    "DRT_THREADS": 2,
+    "RUN_CTS": true,
+    "RUN_LVS": true,
+    "RUN_DRC": true
+}
