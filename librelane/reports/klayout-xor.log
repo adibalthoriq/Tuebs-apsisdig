@@ -1,0 +1,52 @@
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+[INFO] Using 16 threads…
+[INFO] Using a tile size of 500 µm (square)…
+[INFO] Preparing layers for XOR…
+[INFO] Starting XOR…
+[INFO] Processing XOR report…
+[INFO] Skipping ignored layer 81/14…
+	236/0: 0 differences
+	68/16: 0 differences
+	64/16: 0 differences
+	122/16: 0 differences
+	65/20: 0 differences
+	68/5: 0 differences
+	68/20: 0 differences
+	64/5: 0 differences
+	64/59: 0 differences
+	78/44: 0 differences
+	93/44: 0 differences
+	64/20: 0 differences
+	94/20: 0 differences
+	81/4: 0 differences
+	67/44: 0 differences
+	95/20: 0 differences
+	66/20: 0 differences
+	67/20: 0 differences
+	66/44: 0 differences
+	83/44: 0 differences
+	65/44: 0 differences
+	67/16: 0 differences
+	67/5: 0 differences
+	81/23: 0 differences
+	235/4: 0 differences
+	68/44: 0 differences
+	69/20: 0 differences
+	69/44: 0 differences
+	70/20: 0 differences
+	70/44: 0 differences
+	71/20: 0 differences
+	71/44: 0 differences
+	72/20: 0 differences
+	72/5: 0 differences
+	72/16: 0 differences
+	71/5: 0 differences
+	71/16: 0 differences
+	70/5: 0 differences
+	70/16: 0 differences
+	69/5: 0 differences
+	69/16: 0 differences
+---
+Total XOR differences: 0
+%OL_METRIC_I design__xor_difference__count 0

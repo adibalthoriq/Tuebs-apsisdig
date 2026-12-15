@@ -1,0 +1,959 @@
+Netgen 1.5.331 compiled on Fri Nov 20 12:05:32 UTC 2026
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning:  A case-insensitive file has been read and so the	verilog file must be treated case-insensitive to match.
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_40_12.spice'...
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_60_12.spice'...
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_12.spice'...
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_8.spice'...
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice'...
+Call to undefined subcircuit sky130_fd_pr__res_generic_po
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__diode_pw2nd_05v5
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_sc_hd__nand2_2
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_sc_hd__nor2_2
+Creating placeholder cell definition.
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_12.spice'...
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_2.spice'...
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_4.spice'...
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_80_12.spice'...
+Reading SPICE netlist file '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_20_12.spice'...
+Reading Verilog netlist file '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/52-openroad-fillinsertion/tiny_cnn_top.pnl.v'...
+Warning:  A case-insensitive file has been read and so the	verilog file must be treated case-insensitive to match.
+Note:  Implicit pin X in instance clkload0 of sky130_fd_sc_hd__clkbuf_16 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload1 of sky130_fd_sc_hd__clkbuf_8 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload10 of sky130_fd_sc_hd__clkbuf_8 in cell tiny_cnn_top
+Note:  Implicit pin Y in instance clkload11 of sky130_fd_sc_hd__clkinv_2 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload12 of sky130_fd_sc_hd__clkbuf_1 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload13 of sky130_fd_sc_hd__clkbuf_1 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload14 of sky130_fd_sc_hd__clkbuf_1 in cell tiny_cnn_top
+Note:  Implicit pin Y in instance clkload15 of sky130_fd_sc_hd__clkinv_2 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload16 of sky130_fd_sc_hd__clkbuf_8 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload2 of sky130_fd_sc_hd__clkbuf_8 in cell tiny_cnn_top
+Note:  Implicit pin Y in instance clkload3 of sky130_fd_sc_hd__bufinv_16 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload4 of sky130_fd_sc_hd__clkbuf_8 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload5 of sky130_fd_sc_hd__clkbuf_1 in cell tiny_cnn_top
+Note:  Implicit pin Y in instance clkload6 of sky130_fd_sc_hd__clkinv_2 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload7 of sky130_fd_sc_hd__clkbuf_8 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload8 of sky130_fd_sc_hd__clkbuf_1 in cell tiny_cnn_top
+Note:  Implicit pin X in instance clkload9 of sky130_fd_sc_hd__clkbuf_8 in cell tiny_cnn_top
+Treating empty subcircuits as black-box cells
+Generating JSON file result
+
+Reading setup file /nix/store/ac8070k1xr5cq5q98gfp8gsi4pm69dqa-python3.13-librelane-3.1.0.dev8/lib/python3.13/site-packages/librelane/scripts/netgen/setup.tcl
+
+Model sky130_fd_pr__res_generic_po pin 1 == 2
+No property value found for device sky130_fd_pr__res_generic_po
+No property mult found for device sky130_fd_pr__res_generic_po
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__pfet_01v8_hvt pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__pfet_01v8_hvt
+No property area found for device sky130_fd_pr__pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__pfet_01v8_hvt
+Model sky130_fd_pr__special_nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__special_nfet_01v8
+No property ad found for device sky130_fd_pr__special_nfet_01v8
+No property ps found for device sky130_fd_pr__special_nfet_01v8
+No property pd found for device sky130_fd_pr__special_nfet_01v8
+No property mult found for device sky130_fd_pr__special_nfet_01v8
+No property sa found for device sky130_fd_pr__special_nfet_01v8
+No property sb found for device sky130_fd_pr__special_nfet_01v8
+No property sd found for device sky130_fd_pr__special_nfet_01v8
+No property nf found for device sky130_fd_pr__special_nfet_01v8
+No property nrd found for device sky130_fd_pr__special_nfet_01v8
+No property nrs found for device sky130_fd_pr__special_nfet_01v8
+No property area found for device sky130_fd_pr__special_nfet_01v8
+No property perim found for device sky130_fd_pr__special_nfet_01v8
+No property topography found for device sky130_fd_pr__special_nfet_01v8
+Model sky130_fd_pr__special_pfet_01v8_hvt pin 1 == 3
+No property as found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property ad found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property ps found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property pd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property mult found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property area found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property value found for device sky130_fd_pr__diode_pw2nd_05v5
+No property mult found for device sky130_fd_pr__diode_pw2nd_05v5
+Comparison output logged to file /root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/70-netgen-lvs/reports/lvs.netgen.rpt
+Logging to file "/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/70-netgen-lvs/reports/lvs.netgen.rpt" enabled
+Circuit sky130_fd_sc_hd__decap_4 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__fill_1'
+Circuit sky130_fd_sc_hd__fill_1 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__fill_1'
+Circuit sky130_fd_sc_hd__fill_1 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+
+Circuit sky130_fd_sc_hd__fill_1 contains no devices.
+Circuit sky130_fd_sc_hd__decap_6 contains no devices.
+Circuit sky130_fd_sc_hd__decap_12 contains no devices.
+Circuit sky130_fd_sc_hd__nand2_1 contains no devices.
+Circuit sky130_fd_sc_hd__decap_3 contains no devices.
+Circuit sky130_fd_sc_hd__decap_8 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__tapvpwrvgnd_1'
+Circuit sky130_fd_sc_hd__tapvpwrvgnd_1 contains 0 device instances.
+Circuit contains 0 nets, and 2 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__tapvpwrvgnd_1'
+Circuit sky130_fd_sc_hd__tapvpwrvgnd_1 contains 0 device instances.
+Circuit contains 0 nets, and 2 disconnected pins.
+
+Circuit sky130_fd_sc_hd__tapvpwrvgnd_1 contains no devices.
+Circuit sky130_fd_sc_hd__xnor2_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__fill_2'
+Circuit sky130_fd_sc_hd__fill_2 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__fill_2'
+Circuit sky130_fd_sc_hd__fill_2 contains 0 device instances.
+Circuit contains 0 nets, and 4 disconnected pins.
+
+Circuit sky130_fd_sc_hd__fill_2 contains no devices.
+Circuit sky130_fd_sc_hd__nor2_1 contains no devices.
+Circuit sky130_fd_sc_hd__nand3b_1 contains no devices.
+Circuit sky130_fd_sc_hd__mux2i_1 contains no devices.
+Circuit sky130_fd_sc_hd__maj3_1 contains no devices.
+Circuit sky130_fd_sc_hd__nand3_1 contains no devices.
+Circuit sky130_fd_sc_hd__buf_1 contains no devices.
+Circuit sky130_fd_sc_hd__o21ai_0 contains no devices.
+Circuit sky130_fd_sc_hd__a22o_1 contains no devices.
+Circuit sky130_fd_sc_hd__nor3_1 contains no devices.
+Circuit sky130_fd_sc_hd__a31oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__dfrtp_1 contains no devices.
+Circuit sky130_fd_sc_hd__a21oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__a211oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__inv_1 contains no devices.
+Circuit sky130_fd_sc_hd__o21ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__nor2_4 contains no devices.
+Circuit sky130_fd_sc_hd__a22oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__clkbuf_2 contains no devices.
+Circuit sky130_fd_sc_hd__buf_2 contains no devices.
+Circuit sky130_fd_sc_hd__o2bb2ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__xor2_1 contains no devices.
+Circuit sky130_fd_sc_hd__clkbuf_1 contains no devices.
+Circuit sky130_fd_sc_hd__a21oi_2 contains no devices.
+Circuit sky130_fd_sc_hd__o21a_1 contains no devices.
+Circuit sky130_fd_sc_hd__and2_1 contains no devices.
+Circuit sky130_fd_sc_hd__nand4_1 contains no devices.
+Circuit sky130_fd_sc_hd__nor2b_1 contains no devices.
+Circuit sky130_fd_sc_hd__o2111ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__o211ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__o22ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__o311ai_0 contains no devices.
+Circuit sky130_fd_sc_hd__a221oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__dlygate4sd3_1 contains no devices.
+Circuit sky130_fd_sc_hd__or2_2 contains no devices.
+Circuit sky130_fd_sc_hd__o31ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__clkbuf_4 contains no devices.
+Circuit sky130_fd_sc_hd__nand2b_1 contains no devices.
+Circuit sky130_fd_sc_hd__o221ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__a21boi_0 contains no devices.
+Circuit sky130_fd_sc_hd__a311o_1 contains no devices.
+Circuit sky130_fd_sc_hd__clkdlybuf4s50_1 contains no devices.
+Circuit sky130_fd_sc_hd__clkdlybuf4s25_1 contains no devices.
+Circuit sky130_fd_sc_hd__buf_4 contains no devices.
+Circuit sky130_fd_sc_hd__a21o_1 contains no devices.
+Circuit sky130_fd_sc_hd__mux2_2 contains no devices.
+Circuit sky130_fd_sc_hd__nor4_2 contains no devices.
+Circuit sky130_fd_sc_hd__clkbuf_16 contains no devices.
+Circuit sky130_fd_sc_hd__a211o_1 contains no devices.
+Circuit sky130_fd_sc_hd__a222oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__and3_1 contains no devices.
+Circuit sky130_fd_sc_hd__nor4_1 contains no devices.
+Circuit sky130_fd_sc_hd__o21bai_2 contains no devices.
+Circuit sky130_fd_sc_hd__a311oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__diode_2 contains no devices.
+Circuit sky130_fd_sc_hd__inv_2 contains no devices.
+Circuit sky130_fd_sc_hd__a221o_1 contains no devices.
+Circuit sky130_fd_sc_hd__a2bb2oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__or4_1 contains no devices.
+Circuit sky130_fd_sc_hd__and2_0 contains no devices.
+Circuit sky130_fd_sc_hd__o41ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__a32oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__o311a_1 contains no devices.
+Circuit sky130_fd_sc_hd__clkdlybuf4s15_1 contains no devices.
+Circuit sky130_fd_sc_hd__clkbuf_8 contains no devices.
+Circuit sky130_fd_sc_hd__nor3_2 contains no devices.
+Circuit sky130_fd_sc_hd__or3_1 contains no devices.
+Circuit sky130_fd_sc_hd__o22a_1 contains no devices.
+Circuit sky130_fd_sc_hd__buf_8 contains no devices.
+Circuit sky130_fd_sc_hd__buf_6 contains no devices.
+Circuit sky130_fd_sc_hd__o32ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__a41o_1 contains no devices.
+Circuit sky130_fd_sc_hd__o21bai_1 contains no devices.
+Circuit sky130_fd_sc_hd__a211oi_2 contains no devices.
+Circuit sky130_fd_sc_hd__a41oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__xor2_2 contains no devices.
+Circuit sky130_fd_sc_hd__a32o_1 contains no devices.
+Circuit sky130_fd_sc_hd__a31oi_2 contains no devices.
+Circuit sky130_fd_sc_hd__nor3b_1 contains no devices.
+Circuit sky130_fd_sc_hd__nor2_2 contains no devices.
+Circuit sky130_fd_sc_hd__a31o_2 contains no devices.
+Circuit sky130_fd_sc_hd__and4_1 contains no devices.
+Circuit sky130_fd_sc_hd__o21ai_4 contains no devices.
+Circuit sky130_fd_sc_hd__o211a_1 contains no devices.
+Circuit sky130_fd_sc_hd__xnor2_2 contains no devices.
+Circuit sky130_fd_sc_hd__nor4b_1 contains no devices.
+Circuit sky130_fd_sc_hd__o31a_1 contains no devices.
+Circuit sky130_fd_sc_hd__o221a_2 contains no devices.
+Circuit sky130_fd_sc_hd__o22ai_2 contains no devices.
+Circuit sky130_fd_sc_hd__clkdlybuf4s18_1 contains no devices.
+Circuit sky130_fd_sc_hd__a21bo_2 contains no devices.
+Circuit sky130_fd_sc_hd__a2111oi_0 contains no devices.
+Circuit sky130_fd_sc_hd__maj3_2 contains no devices.
+Circuit sky130_fd_sc_hd__xor3_1 contains no devices.
+Circuit sky130_fd_sc_hd__mux2i_2 contains no devices.
+Circuit sky130_fd_sc_hd__or3b_1 contains no devices.
+Circuit sky130_fd_sc_hd__o211ai_4 contains no devices.
+Circuit sky130_fd_sc_hd__a22oi_2 contains no devices.
+Circuit sky130_fd_sc_hd__o31ai_2 contains no devices.
+Circuit sky130_fd_sc_hd__bufinv_16 contains no devices.
+Circuit sky130_fd_sc_hd__a311oi_4 contains no devices.
+Circuit sky130_fd_sc_hd__nand3_2 contains no devices.
+Circuit sky130_fd_sc_hd__o221a_4 contains no devices.
+Circuit sky130_fd_sc_hd__or3b_2 contains no devices.
+Circuit sky130_fd_sc_hd__o32ai_4 contains no devices.
+Circuit sky130_fd_sc_hd__o21ai_2 contains no devices.
+Circuit sky130_fd_sc_hd__clkinv_2 contains no devices.
+Circuit sky130_fd_sc_hd__a2111oi_1 contains no devices.
+Circuit sky130_fd_sc_hd__xnor3_1 contains no devices.
+Circuit sky130_fd_sc_hd__o2111ai_2 contains no devices.
+Circuit sky130_fd_sc_hd__o32a_1 contains no devices.
+Circuit sky130_fd_sc_hd__a221o_2 contains no devices.
+Circuit sky130_fd_sc_hd__a221oi_2 contains no devices.
+Circuit sky130_fd_sc_hd__dfrtp_2 contains no devices.
+Circuit sky130_fd_sc_hd__nand2_2 contains no devices.
+Circuit sky130_fd_sc_hd__mux2i_4 contains no devices.
+Circuit sky130_fd_sc_hd__mux2_1 contains no devices.
+Circuit sky130_fd_sc_hd__or4b_1 contains no devices.
+Circuit sky130_fd_sc_hd__nor4bb_4 contains no devices.
+Circuit sky130_fd_sc_hd__nand4b_1 contains no devices.
+Circuit sky130_fd_sc_hd__or3_4 contains no devices.
+Circuit sky130_fd_sc_hd__a311oi_2 contains no devices.
+Circuit sky130_fd_sc_hd__mux4_2 contains no devices.
+Circuit sky130_fd_sc_hd__a31oi_4 contains no devices.
+Circuit sky130_fd_sc_hd__or2_0 contains no devices.
+Circuit sky130_fd_sc_hd__o311ai_2 contains no devices.
+Circuit sky130_fd_sc_hd__o2111a_1 contains no devices.
+Circuit sky130_fd_sc_hd__nand2_4 contains no devices.
+Circuit sky130_fd_sc_hd__nor3_4 contains no devices.
+Circuit sky130_fd_sc_hd__a2111o_1 contains no devices.
+Circuit sky130_fd_sc_hd__a211o_2 contains no devices.
+Circuit sky130_fd_sc_hd__o311ai_4 contains no devices.
+Circuit sky130_fd_sc_hd__a2111oi_2 contains no devices.
+Circuit sky130_fd_sc_hd__a21boi_1 contains no devices.
+Circuit sky130_fd_sc_hd__o221ai_2 contains no devices.
+Circuit sky130_fd_sc_hd__and4b_1 contains no devices.
+Circuit sky130_fd_sc_hd__dfstp_1 contains no devices.
+Circuit sky130_fd_sc_hd__o211a_2 contains no devices.
+Circuit sky130_fd_sc_hd__a32oi_4 contains no devices.
+Circuit sky130_fd_sc_hd__a31o_1 contains no devices.
+Circuit sky130_fd_sc_hd__or2_1 contains no devices.
+Circuit sky130_fd_sc_hd__or4b_4 contains no devices.
+Circuit sky130_fd_sc_hd__nor3b_2 contains no devices.
+Circuit sky130_fd_sc_hd__a2111oi_4 contains no devices.
+Circuit sky130_fd_sc_hd__o41ai_4 contains no devices.
+Circuit sky130_fd_sc_hd__o311ai_1 contains no devices.
+Circuit sky130_fd_sc_hd__nor4bb_1 contains no devices.
+Circuit sky130_fd_sc_hd__o211ai_2 contains no devices.
+Circuit sky130_fd_sc_hd__o2bb2a_1 contains no devices.
+
+Contents of circuit 1:  Circuit: 'tiny_cnn_top'
+Circuit tiny_cnn_top contains 73122 device instances.
+  Class: sky130_fd_sc_hd__xor2_1 instances: 614
+  Class: sky130_fd_sc_hd__o221ai_2 instances:   3
+  Class: sky130_fd_sc_hd__nor4b_1 instances:   9
+  Class: sky130_fd_sc_hd__nor2b_1 instances: 134
+  Class: sky130_fd_sc_hd__clkbuf_16 instances: 133
+  Class: sky130_fd_sc_hd__decap_8 instances: 4345
+  Class: sky130_fd_sc_hd__nor2_2 instances:  14
+  Class: sky130_fd_sc_hd__o41ai_1 instances:   9
+  Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 134
+  Class: sky130_fd_sc_hd__a311oi_1 instances:  10
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 125
+  Class: sky130_fd_sc_hd__a211oi_1 instances:  89
+  Class: sky130_fd_sc_hd__clkdlybuf4s18_1 instances:   1
+  Class: sky130_fd_sc_hd__clkdlybuf4s50_1 instances:  60
+  Class: sky130_fd_sc_hd__or4b_1 instances:   1
+  Class: sky130_fd_sc_hd__a32oi_4 instances:   1
+  Class: sky130_fd_sc_hd__or3b_2 instances:   4
+  Class: sky130_fd_sc_hd__buf_4 instances: 104
+  Class: sky130_fd_sc_hd__nand2_4 instances:   1
+  Class: sky130_fd_sc_hd__o311ai_4 instances:   1
+  Class: sky130_fd_sc_hd__a211o_1 instances:  19
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:   2
+  Class: sky130_fd_sc_hd__a221oi_1 instances:  66
+  Class: sky130_fd_sc_hd__o32ai_4 instances:   2
+  Class: sky130_fd_sc_hd__a21o_1 instances:  79
+  Class: sky130_fd_sc_hd__o21bai_2 instances:   1
+  Class: sky130_fd_sc_hd__or4b_4 instances:   1
+  Class: sky130_fd_sc_hd__a221o_1 instances:   8
+  Class: sky130_fd_sc_hd__nor2_1 instances: 1121
+  Class: sky130_fd_sc_hd__a21bo_2 instances:   3
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   2
+  Class: sky130_fd_sc_hd__o311ai_1 instances:   1
+  Class: sky130_fd_sc_hd__and2_0 instances:  15
+  Class: sky130_fd_sc_hd__nor3b_2 instances:   1
+  Class: sky130_fd_sc_hd__a32oi_1 instances:  14
+  Class: sky130_fd_sc_hd__maj3_2 instances:   7
+  Class: sky130_fd_sc_hd__o32ai_1 instances:  21
+  Class: sky130_fd_sc_hd__or2_0 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_1 instances: 234
+  Class: sky130_fd_sc_hd__mux4_2 instances:   2
+  Class: sky130_fd_sc_hd__a221oi_2 instances:   5
+  Class: sky130_fd_sc_hd__nand2b_1 instances: 149
+  Class: sky130_fd_sc_hd__a21oi_1 instances: 771
+  Class: sky130_fd_sc_hd__xor3_1 instances:   3
+  Class: sky130_fd_sc_hd__dfstp_1 instances:   1
+  Class: sky130_fd_sc_hd__nor4_2 instances:  11
+  Class: sky130_fd_sc_hd__xnor2_1 instances: 1597
+  Class: sky130_fd_sc_hd__a31oi_1 instances:  98
+  Class: sky130_fd_sc_hd__a21boi_1 instances:   3
+  Class: sky130_fd_sc_hd__a311o_1 instances:   4
+  Class: sky130_fd_sc_hd__a222oi_1 instances:  50
+  Class: sky130_fd_sc_hd__nand3b_1 instances:  12
+  Class: sky130_fd_sc_hd__buf_6 instances: 100
+  Class: sky130_fd_sc_hd__nand2_2 instances:   4
+  Class: sky130_fd_sc_hd__nor2_4 instances:   2
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 737
+  Class: sky130_fd_sc_hd__o311ai_2 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_4 instances:   2
+  Class: sky130_fd_sc_hd__inv_1 instances: 463
+  Class: sky130_fd_sc_hd__o21ai_0 instances: 868
+  Class: sky130_fd_sc_hd__o31ai_1 instances:  63
+  Class: sky130_fd_sc_hd__fill_1 instances: 8131
+  Class: sky130_fd_sc_hd__xor2_2 instances:   2
+  Class: sky130_fd_sc_hd__bufinv_16 instances:   1
+  Class: sky130_fd_sc_hd__o32a_1 instances:   4
+  Class: sky130_fd_sc_hd__o2111a_1 instances:   4
+  Class: sky130_fd_sc_hd__a31oi_4 instances:   1
+  Class: sky130_fd_sc_hd__nor3_2 instances:  11
+  Class: sky130_fd_sc_hd__a211oi_2 instances:   7
+  Class: sky130_fd_sc_hd__mux2_2 instances: 161
+  Class: sky130_fd_sc_hd__or3b_1 instances:   2
+  Class: sky130_fd_sc_hd__or2_2 instances:  58
+  Class: sky130_fd_sc_hd__o22ai_1 instances: 145
+  Class: sky130_fd_sc_hd__a22o_1 instances: 126
+  Class: sky130_fd_sc_hd__decap_4 instances: 2963
+  Class: sky130_fd_sc_hd__a2111oi_4 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   3
+  Class: sky130_fd_sc_hd__o211ai_1 instances:  78
+  Class: sky130_fd_sc_hd__a22oi_1 instances: 551
+  Class: sky130_fd_sc_hd__clkbuf_8 instances:  24
+  Class: sky130_fd_sc_hd__o21bai_1 instances:  12
+  Class: sky130_fd_sc_hd__o211a_2 instances:   1
+  Class: sky130_fd_sc_hd__a31o_2 instances:   6
+  Class: sky130_fd_sc_hd__and3_1 instances:  58
+  Class: sky130_fd_sc_hd__a221o_2 instances:   1
+  Class: sky130_fd_sc_hd__a41o_1 instances:   3
+  Class: sky130_fd_sc_hd__o311ai_0 instances:   6
+  Class: sky130_fd_sc_hd__o21ai_2 instances:  11
+  Class: sky130_fd_sc_hd__and2_1 instances:  84
+  Class: sky130_fd_sc_hd__a2111oi_1 instances:   4
+  Class: sky130_fd_sc_hd__nor3b_1 instances:  20
+  Class: sky130_fd_sc_hd__o31a_1 instances:   9
+  Class: sky130_fd_sc_hd__buf_8 instances:   9
+  Class: sky130_fd_sc_hd__or2_1 instances:   2
+  Class: sky130_fd_sc_hd__decap_3 instances: 3318
+  Class: sky130_fd_sc_hd__mux2i_2 instances:  14
+  Class: sky130_fd_sc_hd__or3_4 instances:   1
+  Class: sky130_fd_sc_hd__o2111ai_1 instances:  13
+  Class: sky130_fd_sc_hd__o211ai_4 instances:   1
+  Class: sky130_fd_sc_hd__xnor2_2 instances:  17
+  Class: sky130_fd_sc_hd__a31oi_2 instances:   2
+  Class: sky130_fd_sc_hd__a21boi_0 instances:  33
+  Class: sky130_fd_sc_hd__nor3_4 instances:   1
+  Class: sky130_fd_sc_hd__o221a_4 instances:   1
+  Class: sky130_fd_sc_hd__decap_6 instances: 4754
+  Class: sky130_fd_sc_hd__inv_2 instances:  20
+  Class: sky130_fd_sc_hd__a211o_2 instances:   1
+  Class: sky130_fd_sc_hd__a2111oi_2 instances:   2
+  Class: sky130_fd_sc_hd__diode_2 instances:  18
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   3
+  Class: sky130_fd_sc_hd__fill_2 instances: 2811
+  Class: sky130_fd_sc_hd__nand3_1 instances: 136
+  Class: sky130_fd_sc_hd__or3_1 instances:  39
+  Class: sky130_fd_sc_hd__nand4_1 instances:  60
+  Class: sky130_fd_sc_hd__o2111ai_2 instances:   2
+  Class: sky130_fd_sc_hd__and4_1 instances:   8
+  Class: sky130_fd_sc_hd__a32o_1 instances:  31
+  Class: sky130_fd_sc_hd__nor4bb_1 instances:   2
+  Class: sky130_fd_sc_hd__o311a_1 instances:   4
+  Class: sky130_fd_sc_hd__a2bb2oi_1 instances:   6
+  Class: sky130_fd_sc_hd__buf_2 instances: 400
+  Class: sky130_fd_sc_hd__nor3_1 instances: 145
+  Class: sky130_fd_sc_hd__or4_1 instances:   8
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 8407
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   4
+  Class: sky130_fd_sc_hd__mux2_1 instances:   3
+  Class: sky130_fd_sc_hd__o22a_1 instances:  16
+  Class: sky130_fd_sc_hd__maj3_1 instances: 611
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 460
+  Class: sky130_fd_sc_hd__o22ai_2 instances:   3
+  Class: sky130_fd_sc_hd__and4b_1 instances:   1
+  Class: sky130_fd_sc_hd__xnor3_1 instances:   4
+  Class: sky130_fd_sc_hd__o221ai_1 instances:  30
+  Class: sky130_fd_sc_hd__nor4bb_4 instances:   1
+  Class: sky130_fd_sc_hd__clkdlybuf4s15_1 instances:   1
+  Class: sky130_fd_sc_hd__a21oi_2 instances:  20
+  Class: sky130_fd_sc_hd__a41oi_1 instances:   8
+  Class: sky130_fd_sc_hd__o2bb2a_1 instances:   1
+  Class: sky130_fd_sc_hd__o211ai_2 instances:   1
+  Class: sky130_fd_sc_hd__nor4_1 instances:  25
+  Class: sky130_fd_sc_hd__a22oi_2 instances:   4
+  Class: sky130_fd_sc_hd__nand3_2 instances:   3
+  Class: sky130_fd_sc_hd__o41ai_4 instances:   1
+  Class: sky130_fd_sc_hd__o211a_1 instances:   8
+  Class: sky130_fd_sc_hd__a31o_1 instances:   1
+  Class: sky130_fd_sc_hd__decap_12 instances: 22193
+  Class: sky130_fd_sc_hd__o21a_1 instances:  50
+  Class: sky130_fd_sc_hd__buf_1 instances: 537
+  Class: sky130_fd_sc_hd__o221a_2 instances:   9
+  Class: sky130_fd_sc_hd__nand2_1 instances: 1669
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   2
+  Class: sky130_fd_sc_hd__clkbuf_1 instances: 497
+  Class: sky130_fd_sc_hd__o21ai_1 instances: 649
+  Class: sky130_fd_sc_hd__o2bb2ai_1 instances: 130
+  Class: sky130_fd_sc_hd__dfrtp_1 instances: 1075
+  Class: sky130_fd_sc_hd__a2111oi_0 instances:   6
+  Class: sky130_fd_sc_hd__a2111o_1 instances:   1
+  Class: sky130_fd_sc_hd__nand4b_1 instances:   5
+Circuit contains 16196 nets.
+Contents of circuit 2:  Circuit: 'tiny_cnn_top'
+Circuit tiny_cnn_top contains 73122 device instances.
+  Class: sky130_fd_sc_hd__xor2_1 instances: 614
+  Class: sky130_fd_sc_hd__o221ai_2 instances:   3
+  Class: sky130_fd_sc_hd__nor4b_1 instances:   9
+  Class: sky130_fd_sc_hd__nor2b_1 instances: 134
+  Class: sky130_fd_sc_hd__clkbuf_16 instances: 133
+  Class: sky130_fd_sc_hd__decap_8 instances: 4345
+  Class: sky130_fd_sc_hd__nor2_2 instances:  14
+  Class: sky130_fd_sc_hd__o41ai_1 instances:   9
+  Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 134
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 125
+  Class: sky130_fd_sc_hd__a311oi_1 instances:  10
+  Class: sky130_fd_sc_hd__a211oi_1 instances:  89
+  Class: sky130_fd_sc_hd__clkdlybuf4s18_1 instances:   1
+  Class: sky130_fd_sc_hd__clkdlybuf4s50_1 instances:  60
+  Class: sky130_fd_sc_hd__or4b_1 instances:   1
+  Class: sky130_fd_sc_hd__a32oi_4 instances:   1
+  Class: sky130_fd_sc_hd__or3b_2 instances:   4
+  Class: sky130_fd_sc_hd__buf_4 instances: 104
+  Class: sky130_fd_sc_hd__nand2_4 instances:   1
+  Class: sky130_fd_sc_hd__o311ai_4 instances:   1
+  Class: sky130_fd_sc_hd__a211o_1 instances:  19
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:   2
+  Class: sky130_fd_sc_hd__a221oi_1 instances:  66
+  Class: sky130_fd_sc_hd__o32ai_4 instances:   2
+  Class: sky130_fd_sc_hd__a21o_1 instances:  79
+  Class: sky130_fd_sc_hd__o21bai_2 instances:   1
+  Class: sky130_fd_sc_hd__or4b_4 instances:   1
+  Class: sky130_fd_sc_hd__a221o_1 instances:   8
+  Class: sky130_fd_sc_hd__nor2_1 instances: 1121
+  Class: sky130_fd_sc_hd__a21bo_2 instances:   3
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   2
+  Class: sky130_fd_sc_hd__o311ai_1 instances:   1
+  Class: sky130_fd_sc_hd__and2_0 instances:  15
+  Class: sky130_fd_sc_hd__nor3b_2 instances:   1
+  Class: sky130_fd_sc_hd__a32oi_1 instances:  14
+  Class: sky130_fd_sc_hd__o32ai_1 instances:  21
+  Class: sky130_fd_sc_hd__maj3_2 instances:   7
+  Class: sky130_fd_sc_hd__or2_0 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_1 instances: 234
+  Class: sky130_fd_sc_hd__mux4_2 instances:   2
+  Class: sky130_fd_sc_hd__nand2b_1 instances: 149
+  Class: sky130_fd_sc_hd__a221oi_2 instances:   5
+  Class: sky130_fd_sc_hd__a21oi_1 instances: 771
+  Class: sky130_fd_sc_hd__xor3_1 instances:   3
+  Class: sky130_fd_sc_hd__dfstp_1 instances:   1
+  Class: sky130_fd_sc_hd__nor4_2 instances:  11
+  Class: sky130_fd_sc_hd__xnor2_1 instances: 1597
+  Class: sky130_fd_sc_hd__a31oi_1 instances:  98
+  Class: sky130_fd_sc_hd__a21boi_1 instances:   3
+  Class: sky130_fd_sc_hd__a311o_1 instances:   4
+  Class: sky130_fd_sc_hd__a222oi_1 instances:  50
+  Class: sky130_fd_sc_hd__nand3b_1 instances:  12
+  Class: sky130_fd_sc_hd__buf_6 instances: 100
+  Class: sky130_fd_sc_hd__nand2_2 instances:   4
+  Class: sky130_fd_sc_hd__nor2_4 instances:   2
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 737
+  Class: sky130_fd_sc_hd__o311ai_2 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_4 instances:   2
+  Class: sky130_fd_sc_hd__inv_1 instances: 463
+  Class: sky130_fd_sc_hd__o21ai_0 instances: 868
+  Class: sky130_fd_sc_hd__o31ai_1 instances:  63
+  Class: sky130_fd_sc_hd__fill_1 instances: 8131
+  Class: sky130_fd_sc_hd__xor2_2 instances:   2
+  Class: sky130_fd_sc_hd__bufinv_16 instances:   1
+  Class: sky130_fd_sc_hd__o32a_1 instances:   4
+  Class: sky130_fd_sc_hd__o2111a_1 instances:   4
+  Class: sky130_fd_sc_hd__a31oi_4 instances:   1
+  Class: sky130_fd_sc_hd__nor3_2 instances:  11
+  Class: sky130_fd_sc_hd__a211oi_2 instances:   7
+  Class: sky130_fd_sc_hd__mux2_2 instances: 161
+  Class: sky130_fd_sc_hd__or3b_1 instances:   2
+  Class: sky130_fd_sc_hd__or2_2 instances:  58
+  Class: sky130_fd_sc_hd__o22ai_1 instances: 145
+  Class: sky130_fd_sc_hd__decap_4 instances: 2963
+  Class: sky130_fd_sc_hd__a22o_1 instances: 126
+  Class: sky130_fd_sc_hd__a2111oi_4 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   3
+  Class: sky130_fd_sc_hd__o211ai_1 instances:  78
+  Class: sky130_fd_sc_hd__a22oi_1 instances: 551
+  Class: sky130_fd_sc_hd__clkbuf_8 instances:  24
+  Class: sky130_fd_sc_hd__o21bai_1 instances:  12
+  Class: sky130_fd_sc_hd__o211a_2 instances:   1
+  Class: sky130_fd_sc_hd__a31o_2 instances:   6
+  Class: sky130_fd_sc_hd__and3_1 instances:  58
+  Class: sky130_fd_sc_hd__a221o_2 instances:   1
+  Class: sky130_fd_sc_hd__o311ai_0 instances:   6
+  Class: sky130_fd_sc_hd__a41o_1 instances:   3
+  Class: sky130_fd_sc_hd__o21ai_2 instances:  11
+  Class: sky130_fd_sc_hd__and2_1 instances:  84
+  Class: sky130_fd_sc_hd__a2111oi_1 instances:   4
+  Class: sky130_fd_sc_hd__nor3b_1 instances:  20
+  Class: sky130_fd_sc_hd__o31a_1 instances:   9
+  Class: sky130_fd_sc_hd__buf_8 instances:   9
+  Class: sky130_fd_sc_hd__or2_1 instances:   2
+  Class: sky130_fd_sc_hd__decap_3 instances: 3318
+  Class: sky130_fd_sc_hd__mux2i_2 instances:  14
+  Class: sky130_fd_sc_hd__or3_4 instances:   1
+  Class: sky130_fd_sc_hd__o2111ai_1 instances:  13
+  Class: sky130_fd_sc_hd__o211ai_4 instances:   1
+  Class: sky130_fd_sc_hd__xnor2_2 instances:  17
+  Class: sky130_fd_sc_hd__a31oi_2 instances:   2
+  Class: sky130_fd_sc_hd__a21boi_0 instances:  33
+  Class: sky130_fd_sc_hd__nor3_4 instances:   1
+  Class: sky130_fd_sc_hd__o221a_4 instances:   1
+  Class: sky130_fd_sc_hd__decap_6 instances: 4754
+  Class: sky130_fd_sc_hd__inv_2 instances:  20
+  Class: sky130_fd_sc_hd__a211o_2 instances:   1
+  Class: sky130_fd_sc_hd__a2111oi_2 instances:   2
+  Class: sky130_fd_sc_hd__diode_2 instances:  18
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   3
+  Class: sky130_fd_sc_hd__fill_2 instances: 2811
+  Class: sky130_fd_sc_hd__nand3_1 instances: 136
+  Class: sky130_fd_sc_hd__or3_1 instances:  39
+  Class: sky130_fd_sc_hd__nand4_1 instances:  60
+  Class: sky130_fd_sc_hd__o2111ai_2 instances:   2
+  Class: sky130_fd_sc_hd__and4_1 instances:   8
+  Class: sky130_fd_sc_hd__a32o_1 instances:  31
+  Class: sky130_fd_sc_hd__o311a_1 instances:   4
+  Class: sky130_fd_sc_hd__nor4bb_1 instances:   2
+  Class: sky130_fd_sc_hd__a2bb2oi_1 instances:   6
+  Class: sky130_fd_sc_hd__buf_2 instances: 400
+  Class: sky130_fd_sc_hd__nor3_1 instances: 145
+  Class: sky130_fd_sc_hd__or4_1 instances:   8
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 8407
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   4
+  Class: sky130_fd_sc_hd__mux2_1 instances:   3
+  Class: sky130_fd_sc_hd__o22a_1 instances:  16
+  Class: sky130_fd_sc_hd__maj3_1 instances: 611
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 460
+  Class: sky130_fd_sc_hd__o22ai_2 instances:   3
+  Class: sky130_fd_sc_hd__and4b_1 instances:   1
+  Class: sky130_fd_sc_hd__xnor3_1 instances:   4
+  Class: sky130_fd_sc_hd__o221ai_1 instances:  30
+  Class: sky130_fd_sc_hd__nor4bb_4 instances:   1
+  Class: sky130_fd_sc_hd__clkdlybuf4s15_1 instances:   1
+  Class: sky130_fd_sc_hd__a21oi_2 instances:  20
+  Class: sky130_fd_sc_hd__a41oi_1 instances:   8
+  Class: sky130_fd_sc_hd__o211ai_2 instances:   1
+  Class: sky130_fd_sc_hd__o2bb2a_1 instances:   1
+  Class: sky130_fd_sc_hd__nor4_1 instances:  25
+  Class: sky130_fd_sc_hd__a22oi_2 instances:   4
+  Class: sky130_fd_sc_hd__nand3_2 instances:   3
+  Class: sky130_fd_sc_hd__o41ai_4 instances:   1
+  Class: sky130_fd_sc_hd__o211a_1 instances:   8
+  Class: sky130_fd_sc_hd__a31o_1 instances:   1
+  Class: sky130_fd_sc_hd__decap_12 instances: 22193
+  Class: sky130_fd_sc_hd__o21a_1 instances:  50
+  Class: sky130_fd_sc_hd__buf_1 instances: 537
+  Class: sky130_fd_sc_hd__o221a_2 instances:   9
+  Class: sky130_fd_sc_hd__nand2_1 instances: 1669
+  Class: sky130_fd_sc_hd__clkbuf_1 instances: 497
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   2
+  Class: sky130_fd_sc_hd__o21ai_1 instances: 649
+  Class: sky130_fd_sc_hd__o2bb2ai_1 instances: 130
+  Class: sky130_fd_sc_hd__dfrtp_1 instances: 1075
+  Class: sky130_fd_sc_hd__a2111oi_0 instances:   6
+  Class: sky130_fd_sc_hd__nand4b_1 instances:   5
+  Class: sky130_fd_sc_hd__a2111o_1 instances:   1
+Circuit contains 16196 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'tiny_cnn_top'
+Circuit tiny_cnn_top contains 16206 device instances.
+  Class: sky130_fd_sc_hd__xor2_1 instances: 614
+  Class: sky130_fd_sc_hd__o221ai_2 instances:   3
+  Class: sky130_fd_sc_hd__nor4b_1 instances:   9
+  Class: sky130_fd_sc_hd__nor2b_1 instances: 134
+  Class: sky130_fd_sc_hd__clkbuf_16 instances: 133
+  Class: sky130_fd_sc_hd__decap_8 instances:   1
+  Class: sky130_fd_sc_hd__nor2_2 instances:  14
+  Class: sky130_fd_sc_hd__o41ai_1 instances:   9
+  Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 134
+  Class: sky130_fd_sc_hd__a311oi_1 instances:  10
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 125
+  Class: sky130_fd_sc_hd__a211oi_1 instances:  89
+  Class: sky130_fd_sc_hd__clkdlybuf4s18_1 instances:   1
+  Class: sky130_fd_sc_hd__clkdlybuf4s50_1 instances:  60
+  Class: sky130_fd_sc_hd__or4b_1 instances:   1
+  Class: sky130_fd_sc_hd__a32oi_4 instances:   1
+  Class: sky130_fd_sc_hd__or3b_2 instances:   4
+  Class: sky130_fd_sc_hd__buf_4 instances: 104
+  Class: sky130_fd_sc_hd__nand2_4 instances:   1
+  Class: sky130_fd_sc_hd__o311ai_4 instances:   1
+  Class: sky130_fd_sc_hd__a211o_1 instances:  19
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:   2
+  Class: sky130_fd_sc_hd__a221oi_1 instances:  66
+  Class: sky130_fd_sc_hd__o32ai_4 instances:   2
+  Class: sky130_fd_sc_hd__a21o_1 instances:  79
+  Class: sky130_fd_sc_hd__o21bai_2 instances:   1
+  Class: sky130_fd_sc_hd__or4b_4 instances:   1
+  Class: sky130_fd_sc_hd__a221o_1 instances:   8
+  Class: sky130_fd_sc_hd__nor2_1 instances: 1121
+  Class: sky130_fd_sc_hd__a21bo_2 instances:   3
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   2
+  Class: sky130_fd_sc_hd__o311ai_1 instances:   1
+  Class: sky130_fd_sc_hd__and2_0 instances:  15
+  Class: sky130_fd_sc_hd__nor3b_2 instances:   1
+  Class: sky130_fd_sc_hd__a32oi_1 instances:  14
+  Class: sky130_fd_sc_hd__maj3_2 instances:   7
+  Class: sky130_fd_sc_hd__o32ai_1 instances:  21
+  Class: sky130_fd_sc_hd__or2_0 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_1 instances: 234
+  Class: sky130_fd_sc_hd__mux4_2 instances:   2
+  Class: sky130_fd_sc_hd__a221oi_2 instances:   5
+  Class: sky130_fd_sc_hd__nand2b_1 instances: 149
+  Class: sky130_fd_sc_hd__a21oi_1 instances: 771
+  Class: sky130_fd_sc_hd__xor3_1 instances:   3
+  Class: sky130_fd_sc_hd__dfstp_1 instances:   1
+  Class: sky130_fd_sc_hd__nor4_2 instances:  11
+  Class: sky130_fd_sc_hd__xnor2_1 instances: 1597
+  Class: sky130_fd_sc_hd__a31oi_1 instances:  98
+  Class: sky130_fd_sc_hd__a21boi_1 instances:   3
+  Class: sky130_fd_sc_hd__a311o_1 instances:   4
+  Class: sky130_fd_sc_hd__a222oi_1 instances:  50
+  Class: sky130_fd_sc_hd__nand3b_1 instances:  12
+  Class: sky130_fd_sc_hd__buf_6 instances: 100
+  Class: sky130_fd_sc_hd__nand2_2 instances:   4
+  Class: sky130_fd_sc_hd__nor2_4 instances:   2
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 737
+  Class: sky130_fd_sc_hd__o311ai_2 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_4 instances:   2
+  Class: sky130_fd_sc_hd__inv_1 instances: 463
+  Class: sky130_fd_sc_hd__o21ai_0 instances: 868
+  Class: sky130_fd_sc_hd__o31ai_1 instances:  63
+  Class: sky130_fd_sc_hd__fill_1 instances:   1
+  Class: sky130_fd_sc_hd__xor2_2 instances:   2
+  Class: sky130_fd_sc_hd__bufinv_16 instances:   1
+  Class: sky130_fd_sc_hd__o32a_1 instances:   4
+  Class: sky130_fd_sc_hd__o2111a_1 instances:   4
+  Class: sky130_fd_sc_hd__a31oi_4 instances:   1
+  Class: sky130_fd_sc_hd__nor3_2 instances:  11
+  Class: sky130_fd_sc_hd__a211oi_2 instances:   7
+  Class: sky130_fd_sc_hd__mux2_2 instances: 161
+  Class: sky130_fd_sc_hd__or3b_1 instances:   2
+  Class: sky130_fd_sc_hd__or2_2 instances:  58
+  Class: sky130_fd_sc_hd__o22ai_1 instances: 145
+  Class: sky130_fd_sc_hd__a22o_1 instances: 126
+  Class: sky130_fd_sc_hd__decap_4 instances:   1
+  Class: sky130_fd_sc_hd__a2111oi_4 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   3
+  Class: sky130_fd_sc_hd__o211ai_1 instances:  78
+  Class: sky130_fd_sc_hd__a22oi_1 instances: 551
+  Class: sky130_fd_sc_hd__clkbuf_8 instances:  24
+  Class: sky130_fd_sc_hd__o21bai_1 instances:  12
+  Class: sky130_fd_sc_hd__o211a_2 instances:   1
+  Class: sky130_fd_sc_hd__a31o_2 instances:   6
+  Class: sky130_fd_sc_hd__and3_1 instances:  58
+  Class: sky130_fd_sc_hd__a221o_2 instances:   1
+  Class: sky130_fd_sc_hd__a41o_1 instances:   3
+  Class: sky130_fd_sc_hd__o311ai_0 instances:   6
+  Class: sky130_fd_sc_hd__o21ai_2 instances:  11
+  Class: sky130_fd_sc_hd__and2_1 instances:  84
+  Class: sky130_fd_sc_hd__a2111oi_1 instances:   4
+  Class: sky130_fd_sc_hd__nor3b_1 instances:  20
+  Class: sky130_fd_sc_hd__o31a_1 instances:   9
+  Class: sky130_fd_sc_hd__buf_8 instances:   9
+  Class: sky130_fd_sc_hd__or2_1 instances:   2
+  Class: sky130_fd_sc_hd__decap_3 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_2 instances:  14
+  Class: sky130_fd_sc_hd__or3_4 instances:   1
+  Class: sky130_fd_sc_hd__o2111ai_1 instances:  13
+  Class: sky130_fd_sc_hd__o211ai_4 instances:   1
+  Class: sky130_fd_sc_hd__xnor2_2 instances:  17
+  Class: sky130_fd_sc_hd__a31oi_2 instances:   2
+  Class: sky130_fd_sc_hd__a21boi_0 instances:  33
+  Class: sky130_fd_sc_hd__nor3_4 instances:   1
+  Class: sky130_fd_sc_hd__o221a_4 instances:   1
+  Class: sky130_fd_sc_hd__decap_6 instances:   1
+  Class: sky130_fd_sc_hd__inv_2 instances:  20
+  Class: sky130_fd_sc_hd__a211o_2 instances:   1
+  Class: sky130_fd_sc_hd__a2111oi_2 instances:   2
+  Class: sky130_fd_sc_hd__diode_2 instances:  16
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   3
+  Class: sky130_fd_sc_hd__fill_2 instances:   1
+  Class: sky130_fd_sc_hd__nand3_1 instances: 136
+  Class: sky130_fd_sc_hd__or3_1 instances:  39
+  Class: sky130_fd_sc_hd__nand4_1 instances:  60
+  Class: sky130_fd_sc_hd__o2111ai_2 instances:   2
+  Class: sky130_fd_sc_hd__and4_1 instances:   8
+  Class: sky130_fd_sc_hd__a32o_1 instances:  31
+  Class: sky130_fd_sc_hd__nor4bb_1 instances:   2
+  Class: sky130_fd_sc_hd__o311a_1 instances:   4
+  Class: sky130_fd_sc_hd__a2bb2oi_1 instances:   6
+  Class: sky130_fd_sc_hd__buf_2 instances: 400
+  Class: sky130_fd_sc_hd__nor3_1 instances: 145
+  Class: sky130_fd_sc_hd__or4_1 instances:   8
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   4
+  Class: sky130_fd_sc_hd__mux2_1 instances:   3
+  Class: sky130_fd_sc_hd__o22a_1 instances:  16
+  Class: sky130_fd_sc_hd__maj3_1 instances: 611
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 460
+  Class: sky130_fd_sc_hd__o22ai_2 instances:   3
+  Class: sky130_fd_sc_hd__and4b_1 instances:   1
+  Class: sky130_fd_sc_hd__xnor3_1 instances:   4
+  Class: sky130_fd_sc_hd__o221ai_1 instances:  30
+  Class: sky130_fd_sc_hd__nor4bb_4 instances:   1
+  Class: sky130_fd_sc_hd__clkdlybuf4s15_1 instances:   1
+  Class: sky130_fd_sc_hd__a21oi_2 instances:  20
+  Class: sky130_fd_sc_hd__a41oi_1 instances:   8
+  Class: sky130_fd_sc_hd__o2bb2a_1 instances:   1
+  Class: sky130_fd_sc_hd__o211ai_2 instances:   1
+  Class: sky130_fd_sc_hd__nor4_1 instances:  25
+  Class: sky130_fd_sc_hd__a22oi_2 instances:   4
+  Class: sky130_fd_sc_hd__nand3_2 instances:   3
+  Class: sky130_fd_sc_hd__o41ai_4 instances:   1
+  Class: sky130_fd_sc_hd__o211a_1 instances:   8
+  Class: sky130_fd_sc_hd__a31o_1 instances:   1
+  Class: sky130_fd_sc_hd__decap_12 instances:   1
+  Class: sky130_fd_sc_hd__o21a_1 instances:  50
+  Class: sky130_fd_sc_hd__buf_1 instances: 537
+  Class: sky130_fd_sc_hd__o221a_2 instances:   9
+  Class: sky130_fd_sc_hd__nand2_1 instances: 1669
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   2
+  Class: sky130_fd_sc_hd__clkbuf_1 instances: 497
+  Class: sky130_fd_sc_hd__o21ai_1 instances: 649
+  Class: sky130_fd_sc_hd__o2bb2ai_1 instances: 130
+  Class: sky130_fd_sc_hd__dfrtp_1 instances: 1075
+  Class: sky130_fd_sc_hd__a2111oi_0 instances:   6
+  Class: sky130_fd_sc_hd__a2111o_1 instances:   1
+  Class: sky130_fd_sc_hd__nand4b_1 instances:   5
+Circuit contains 16196 nets.
+Contents of circuit 2:  Circuit: 'tiny_cnn_top'
+Circuit tiny_cnn_top contains 16206 device instances.
+  Class: sky130_fd_sc_hd__xor2_1 instances: 614
+  Class: sky130_fd_sc_hd__o221ai_2 instances:   3
+  Class: sky130_fd_sc_hd__nor4b_1 instances:   9
+  Class: sky130_fd_sc_hd__nor2b_1 instances: 134
+  Class: sky130_fd_sc_hd__clkbuf_16 instances: 133
+  Class: sky130_fd_sc_hd__decap_8 instances:   1
+  Class: sky130_fd_sc_hd__nor2_2 instances:  14
+  Class: sky130_fd_sc_hd__o41ai_1 instances:   9
+  Class: sky130_fd_sc_hd__clkdlybuf4s25_1 instances: 134
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 125
+  Class: sky130_fd_sc_hd__a311oi_1 instances:  10
+  Class: sky130_fd_sc_hd__a211oi_1 instances:  89
+  Class: sky130_fd_sc_hd__clkdlybuf4s18_1 instances:   1
+  Class: sky130_fd_sc_hd__clkdlybuf4s50_1 instances:  60
+  Class: sky130_fd_sc_hd__or4b_1 instances:   1
+  Class: sky130_fd_sc_hd__a32oi_4 instances:   1
+  Class: sky130_fd_sc_hd__or3b_2 instances:   4
+  Class: sky130_fd_sc_hd__buf_4 instances: 104
+  Class: sky130_fd_sc_hd__nand2_4 instances:   1
+  Class: sky130_fd_sc_hd__o311ai_4 instances:   1
+  Class: sky130_fd_sc_hd__a211o_1 instances:  19
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:   2
+  Class: sky130_fd_sc_hd__a221oi_1 instances:  66
+  Class: sky130_fd_sc_hd__o32ai_4 instances:   2
+  Class: sky130_fd_sc_hd__a21o_1 instances:  79
+  Class: sky130_fd_sc_hd__o21bai_2 instances:   1
+  Class: sky130_fd_sc_hd__or4b_4 instances:   1
+  Class: sky130_fd_sc_hd__a221o_1 instances:   8
+  Class: sky130_fd_sc_hd__nor2_1 instances: 1121
+  Class: sky130_fd_sc_hd__a21bo_2 instances:   3
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   2
+  Class: sky130_fd_sc_hd__o311ai_1 instances:   1
+  Class: sky130_fd_sc_hd__and2_0 instances:  15
+  Class: sky130_fd_sc_hd__nor3b_2 instances:   1
+  Class: sky130_fd_sc_hd__a32oi_1 instances:  14
+  Class: sky130_fd_sc_hd__o32ai_1 instances:  21
+  Class: sky130_fd_sc_hd__maj3_2 instances:   7
+  Class: sky130_fd_sc_hd__or2_0 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_1 instances: 234
+  Class: sky130_fd_sc_hd__mux4_2 instances:   2
+  Class: sky130_fd_sc_hd__nand2b_1 instances: 149
+  Class: sky130_fd_sc_hd__a221oi_2 instances:   5
+  Class: sky130_fd_sc_hd__a21oi_1 instances: 771
+  Class: sky130_fd_sc_hd__xor3_1 instances:   3
+  Class: sky130_fd_sc_hd__dfstp_1 instances:   1
+  Class: sky130_fd_sc_hd__nor4_2 instances:  11
+  Class: sky130_fd_sc_hd__xnor2_1 instances: 1597
+  Class: sky130_fd_sc_hd__a31oi_1 instances:  98
+  Class: sky130_fd_sc_hd__a21boi_1 instances:   3
+  Class: sky130_fd_sc_hd__a311o_1 instances:   4
+  Class: sky130_fd_sc_hd__a222oi_1 instances:  50
+  Class: sky130_fd_sc_hd__nand3b_1 instances:  12
+  Class: sky130_fd_sc_hd__buf_6 instances: 100
+  Class: sky130_fd_sc_hd__nand2_2 instances:   4
+  Class: sky130_fd_sc_hd__nor2_4 instances:   2
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 737
+  Class: sky130_fd_sc_hd__o311ai_2 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_4 instances:   2
+  Class: sky130_fd_sc_hd__inv_1 instances: 463
+  Class: sky130_fd_sc_hd__o21ai_0 instances: 868
+  Class: sky130_fd_sc_hd__o31ai_1 instances:  63
+  Class: sky130_fd_sc_hd__fill_1 instances:   1
+  Class: sky130_fd_sc_hd__xor2_2 instances:   2
+  Class: sky130_fd_sc_hd__bufinv_16 instances:   1
+  Class: sky130_fd_sc_hd__o32a_1 instances:   4
+  Class: sky130_fd_sc_hd__o2111a_1 instances:   4
+  Class: sky130_fd_sc_hd__a31oi_4 instances:   1
+  Class: sky130_fd_sc_hd__nor3_2 instances:  11
+  Class: sky130_fd_sc_hd__a211oi_2 instances:   7
+  Class: sky130_fd_sc_hd__mux2_2 instances: 161
+  Class: sky130_fd_sc_hd__or3b_1 instances:   2
+  Class: sky130_fd_sc_hd__or2_2 instances:  58
+  Class: sky130_fd_sc_hd__o22ai_1 instances: 145
+  Class: sky130_fd_sc_hd__decap_4 instances:   1
+  Class: sky130_fd_sc_hd__a22o_1 instances: 126
+  Class: sky130_fd_sc_hd__a2111oi_4 instances:   1
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   3
+  Class: sky130_fd_sc_hd__o211ai_1 instances:  78
+  Class: sky130_fd_sc_hd__a22oi_1 instances: 551
+  Class: sky130_fd_sc_hd__clkbuf_8 instances:  24
+  Class: sky130_fd_sc_hd__o21bai_1 instances:  12
+  Class: sky130_fd_sc_hd__o211a_2 instances:   1
+  Class: sky130_fd_sc_hd__a31o_2 instances:   6
+  Class: sky130_fd_sc_hd__and3_1 instances:  58
+  Class: sky130_fd_sc_hd__a221o_2 instances:   1
+  Class: sky130_fd_sc_hd__o311ai_0 instances:   6
+  Class: sky130_fd_sc_hd__a41o_1 instances:   3
+  Class: sky130_fd_sc_hd__o21ai_2 instances:  11
+  Class: sky130_fd_sc_hd__and2_1 instances:  84
+  Class: sky130_fd_sc_hd__a2111oi_1 instances:   4
+  Class: sky130_fd_sc_hd__nor3b_1 instances:  20
+  Class: sky130_fd_sc_hd__o31a_1 instances:   9
+  Class: sky130_fd_sc_hd__buf_8 instances:   9
+  Class: sky130_fd_sc_hd__or2_1 instances:   2
+  Class: sky130_fd_sc_hd__decap_3 instances:   1
+  Class: sky130_fd_sc_hd__mux2i_2 instances:  14
+  Class: sky130_fd_sc_hd__or3_4 instances:   1
+  Class: sky130_fd_sc_hd__o2111ai_1 instances:  13
+  Class: sky130_fd_sc_hd__o211ai_4 instances:   1
+  Class: sky130_fd_sc_hd__xnor2_2 instances:  17
+  Class: sky130_fd_sc_hd__a31oi_2 instances:   2
+  Class: sky130_fd_sc_hd__a21boi_0 instances:  33
+  Class: sky130_fd_sc_hd__nor3_4 instances:   1
+  Class: sky130_fd_sc_hd__o221a_4 instances:   1
+  Class: sky130_fd_sc_hd__decap_6 instances:   1
+  Class: sky130_fd_sc_hd__inv_2 instances:  20
+  Class: sky130_fd_sc_hd__a211o_2 instances:   1
+  Class: sky130_fd_sc_hd__a2111oi_2 instances:   2
+  Class: sky130_fd_sc_hd__diode_2 instances:  16
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   3
+  Class: sky130_fd_sc_hd__fill_2 instances:   1
+  Class: sky130_fd_sc_hd__nand3_1 instances: 136
+  Class: sky130_fd_sc_hd__or3_1 instances:  39
+  Class: sky130_fd_sc_hd__nand4_1 instances:  60
+  Class: sky130_fd_sc_hd__o2111ai_2 instances:   2
+  Class: sky130_fd_sc_hd__and4_1 instances:   8
+  Class: sky130_fd_sc_hd__a32o_1 instances:  31
+  Class: sky130_fd_sc_hd__o311a_1 instances:   4
+  Class: sky130_fd_sc_hd__nor4bb_1 instances:   2
+  Class: sky130_fd_sc_hd__a2bb2oi_1 instances:   6
+  Class: sky130_fd_sc_hd__buf_2 instances: 400
+  Class: sky130_fd_sc_hd__nor3_1 instances: 145
+  Class: sky130_fd_sc_hd__or4_1 instances:   8
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   4
+  Class: sky130_fd_sc_hd__mux2_1 instances:   3
+  Class: sky130_fd_sc_hd__o22a_1 instances:  16
+  Class: sky130_fd_sc_hd__maj3_1 instances: 611
+  Class: sky130_fd_sc_hd__dlygate4sd3_1 instances: 460
+  Class: sky130_fd_sc_hd__o22ai_2 instances:   3
+  Class: sky130_fd_sc_hd__and4b_1 instances:   1
+  Class: sky130_fd_sc_hd__xnor3_1 instances:   4
+  Class: sky130_fd_sc_hd__o221ai_1 instances:  30
+  Class: sky130_fd_sc_hd__nor4bb_4 instances:   1
+  Class: sky130_fd_sc_hd__clkdlybuf4s15_1 instances:   1
+  Class: sky130_fd_sc_hd__a21oi_2 instances:  20
+  Class: sky130_fd_sc_hd__a41oi_1 instances:   8
+  Class: sky130_fd_sc_hd__o211ai_2 instances:   1
+  Class: sky130_fd_sc_hd__o2bb2a_1 instances:   1
+  Class: sky130_fd_sc_hd__nor4_1 instances:  25
+  Class: sky130_fd_sc_hd__a22oi_2 instances:   4
+  Class: sky130_fd_sc_hd__nand3_2 instances:   3
+  Class: sky130_fd_sc_hd__o41ai_4 instances:   1
+  Class: sky130_fd_sc_hd__o211a_1 instances:   8
+  Class: sky130_fd_sc_hd__a31o_1 instances:   1
+  Class: sky130_fd_sc_hd__decap_12 instances:   1
+  Class: sky130_fd_sc_hd__o21a_1 instances:  50
+  Class: sky130_fd_sc_hd__buf_1 instances: 537
+  Class: sky130_fd_sc_hd__o221a_2 instances:   9
+  Class: sky130_fd_sc_hd__nand2_1 instances: 1669
+  Class: sky130_fd_sc_hd__clkbuf_1 instances: 497
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   2
+  Class: sky130_fd_sc_hd__o21ai_1 instances: 649
+  Class: sky130_fd_sc_hd__o2bb2ai_1 instances: 130
+  Class: sky130_fd_sc_hd__dfrtp_1 instances: 1075
+  Class: sky130_fd_sc_hd__a2111oi_0 instances:   6
+  Class: sky130_fd_sc_hd__nand4b_1 instances:   5
+  Class: sky130_fd_sc_hd__a2111o_1 instances:   1
+Circuit contains 16196 nets.
+
+Circuit 1 contains 16206 devices, Circuit 2 contains 16206 devices.
+Circuit 1 contains 16196 nets,    Circuit 2 contains 16196 nets.
+
+
+The following subcircuits were treated as black boxes,
+and their contents were not compared:
+  Circuit (1): sky130_fd_sc_hd__decap_4 sky130_fd_sc_hd__decap_6 sky130_fd_sc_hd__decap_12 sky130_fd_sc_hd__nand2_1 sky130_fd_sc_hd__decap_3 sky130_fd_sc_hd__decap_8 sky130_fd_sc_hd__xnor2_1 sky130_fd_sc_hd__nor2_1 sky130_fd_sc_hd__nand3b_1 sky130_fd_sc_hd__mux2i_1 sky130_fd_sc_hd__maj3_1 sky130_fd_sc_hd__nand3_1 sky130_fd_sc_hd__buf_1 sky130_fd_sc_hd__o21ai_0 sky130_fd_sc_hd__a22o_1 sky130_fd_sc_hd__nor3_1 sky130_fd_sc_hd__a31oi_1 sky130_fd_sc_hd__dfrtp_1 sky130_fd_sc_hd__a21oi_1 sky130_fd_sc_hd__a211oi_1 sky130_fd_sc_hd__inv_1 sky130_fd_sc_hd__o21ai_1 sky130_fd_sc_hd__nor2_4 sky130_fd_sc_hd__a22oi_1 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__buf_2 sky130_fd_sc_hd__o2bb2ai_1 sky130_fd_sc_hd__xor2_1 sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__a21oi_2 sky130_fd_sc_hd__o21a_1 sky130_fd_sc_hd__and2_1 sky130_fd_sc_hd__nand4_1 sky130_fd_sc_hd__nor2b_1 sky130_fd_sc_hd__o2111ai_1 sky130_fd_sc_hd__o211ai_1 sky130_fd_sc_hd__o22ai_1 sky130_fd_sc_hd__o311ai_0 sky130_fd_sc_hd__a221oi_1 sky130_fd_sc_hd__dlygate4sd3_1 sky130_fd_sc_hd__or2_2 sky130_fd_sc_hd__o31ai_1 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__nand2b_1 sky130_fd_sc_hd__o221ai_1 sky130_fd_sc_hd__a21boi_0 sky130_fd_sc_hd__a311o_1 sky130_fd_sc_hd__clkdlybuf4s50_1 sky130_fd_sc_hd__clkdlybuf4s25_1 sky130_fd_sc_hd__buf_4 sky130_fd_sc_hd__a21o_1 sky130_fd_sc_hd__mux2_2 sky130_fd_sc_hd__nor4_2 sky130_fd_sc_hd__clkbuf_16 sky130_fd_sc_hd__a211o_1 sky130_fd_sc_hd__a222oi_1 sky130_fd_sc_hd__and3_1 sky130_fd_sc_hd__nor4_1 sky130_fd_sc_hd__o21bai_2 sky130_fd_sc_hd__a311oi_1 sky130_fd_sc_hd__diode_2 sky130_fd_sc_hd__inv_2 sky130_fd_sc_hd__a221o_1 sky130_fd_sc_hd__a2bb2oi_1 sky130_fd_sc_hd__or4_1 sky130_fd_sc_hd__and2_0 sky130_fd_sc_hd__o41ai_1 sky130_fd_sc_hd__a32oi_1 sky130_fd_sc_hd__o311a_1 sky130_fd_sc_hd__clkdlybuf4s15_1 sky130_fd_sc_hd__clkbuf_8 sky130_fd_sc_hd__nor3_2 sky130_fd_sc_hd__or3_1 sky130_fd_sc_hd__o22a_1 sky130_fd_sc_hd__buf_8 sky130_fd_sc_hd__buf_6 sky130_fd_sc_hd__o32ai_1 sky130_fd_sc_hd__a41o_1 sky130_fd_sc_hd__o21bai_1 sky130_fd_sc_hd__a211oi_2 sky130_fd_sc_hd__a41oi_1 sky130_fd_sc_hd__xor2_2 sky130_fd_sc_hd__a32o_1 sky130_fd_sc_hd__a31oi_2 sky130_fd_sc_hd__nor3b_1 sky130_fd_sc_hd__nor2_2 sky130_fd_sc_hd__a31o_2 sky130_fd_sc_hd__and4_1 sky130_fd_sc_hd__o21ai_4 sky130_fd_sc_hd__o211a_1 sky130_fd_sc_hd__xnor2_2 sky130_fd_sc_hd__nor4b_1 sky130_fd_sc_hd__o31a_1 sky130_fd_sc_hd__o221a_2 sky130_fd_sc_hd__o22ai_2 sky130_fd_sc_hd__clkdlybuf4s18_1 sky130_fd_sc_hd__a21bo_2 sky130_fd_sc_hd__a2111oi_0 sky130_fd_sc_hd__maj3_2 sky130_fd_sc_hd__xor3_1 sky130_fd_sc_hd__mux2i_2 sky130_fd_sc_hd__or3b_1 sky130_fd_sc_hd__o211ai_4 sky130_fd_sc_hd__a22oi_2 sky130_fd_sc_hd__o31ai_2 sky130_fd_sc_hd__bufinv_16 sky130_fd_sc_hd__a311oi_4 sky130_fd_sc_hd__nand3_2 sky130_fd_sc_hd__o221a_4 sky130_fd_sc_hd__or3b_2 sky130_fd_sc_hd__o32ai_4 sky130_fd_sc_hd__o21ai_2 sky130_fd_sc_hd__clkinv_2 sky130_fd_sc_hd__a2111oi_1 sky130_fd_sc_hd__xnor3_1 sky130_fd_sc_hd__o2111ai_2 sky130_fd_sc_hd__o32a_1 sky130_fd_sc_hd__a221o_2 sky130_fd_sc_hd__a221oi_2 sky130_fd_sc_hd__dfrtp_2 sky130_fd_sc_hd__nand2_2 sky130_fd_sc_hd__mux2i_4 sky130_fd_sc_hd__mux2_1 sky130_fd_sc_hd__or4b_1 sky130_fd_sc_hd__nor4bb_4 sky130_fd_sc_hd__nand4b_1 sky130_fd_sc_hd__or3_4 sky130_fd_sc_hd__a311oi_2 sky130_fd_sc_hd__mux4_2 sky130_fd_sc_hd__a31oi_4 sky130_fd_sc_hd__or2_0 sky130_fd_sc_hd__o311ai_2 sky130_fd_sc_hd__o2111a_1 sky130_fd_sc_hd__nand2_4 sky130_fd_sc_hd__nor3_4 sky130_fd_sc_hd__a2111o_1 sky130_fd_sc_hd__a211o_2 sky130_fd_sc_hd__o311ai_4 sky130_fd_sc_hd__a2111oi_2 sky130_fd_sc_hd__a21boi_1 sky130_fd_sc_hd__o221ai_2 sky130_fd_sc_hd__and4b_1 sky130_fd_sc_hd__dfstp_1 sky130_fd_sc_hd__o211a_2 sky130_fd_sc_hd__a32oi_4 sky130_fd_sc_hd__a31o_1 sky130_fd_sc_hd__or2_1 sky130_fd_sc_hd__or4b_4 sky130_fd_sc_hd__nor3b_2 sky130_fd_sc_hd__a2111oi_4 sky130_fd_sc_hd__o41ai_4 sky130_fd_sc_hd__o311ai_1 sky130_fd_sc_hd__nor4bb_1 sky130_fd_sc_hd__o211ai_2 sky130_fd_sc_hd__o2bb2a_1
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/70-netgen-lvs/reports/lvs.netgen.rpt" disabled
+LVS Done.

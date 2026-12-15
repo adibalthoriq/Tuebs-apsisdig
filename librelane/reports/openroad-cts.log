@@ -1,0 +1,516 @@
++ define_corners max_tt_025C_1v80 min_ss_100C_1v60 nom_tt_025C_1v80 max_ff_n40C_1v95 nom_ff_n40C_1v95 max_ss_100C_1v60 min_tt_025C_1v80 nom_ss_100C_1v60 min_ff_n40C_1v95
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
++ read_liberty -corner max_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Reading timing library for the 'max_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner max_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib'…
++ read_liberty -corner max_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner max_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner max_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib'…
++ read_liberty -corner max_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner max_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner max_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
++ read_liberty -corner min_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+Reading timing library for the 'min_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner min_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib'…
++ read_liberty -corner min_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner min_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner min_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib'…
++ read_liberty -corner min_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner min_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 18, library slices_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner min_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
++ read_liberty -corner nom_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner nom_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 18, library sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib'…
++ read_liberty -corner nom_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 18, library sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner nom_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 18, library sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner nom_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 18, library sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib'…
++ read_liberty -corner nom_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib line 18, library sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner nom_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 18, library slices_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner nom_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
++ read_liberty -corner max_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner max_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib'…
++ read_liberty -corner max_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner max_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner max_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib'…
++ read_liberty -corner max_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner max_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 18, library slices_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner max_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
++ read_liberty -corner nom_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner nom_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 18, library sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib'…
++ read_liberty -corner nom_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 18, library sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner nom_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 18, library sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner nom_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 18, library sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib'…
++ read_liberty -corner nom_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib line 18, library sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner nom_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 18, library slices_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner nom_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
++ read_liberty -corner max_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner max_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 18, library sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib'…
++ read_liberty -corner max_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 18, library sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner max_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 18, library sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner max_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 18, library sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib'…
++ read_liberty -corner max_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib line 18, library sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner max_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 18, library slices_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner max_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
++ read_liberty -corner min_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner min_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 18, library sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib'…
++ read_liberty -corner min_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 18, library sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner min_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 18, library sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib'…
++ read_liberty -corner min_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 18, library sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib'…
++ read_liberty -corner min_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib line 18, library sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner min_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 18, library slices_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner min_tt_025C_1v80 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
++ read_liberty -corner nom_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner nom_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 18, library sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib'…
++ read_liberty -corner nom_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 18, library sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner nom_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 18, library sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib'…
++ read_liberty -corner nom_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 18, library sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib'…
++ read_liberty -corner nom_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib line 18, library sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner nom_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 18, library slices_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner nom_ss_100C_1v60 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
++ read_liberty -corner min_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner min_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 18, library sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib'…
++ read_liberty -corner min_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 18, library sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib line 43, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner min_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 18, library sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib'…
++ read_liberty -corner min_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 18, library sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib'…
++ read_liberty -corner min_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib line 18, library sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50 already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib'…
++ read_liberty -corner min_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 18, library slices_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib'…
++ read_liberty -corner min_ff_n40C_1v95 /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib
+[WARNING STA-1140] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib line 43, default_fanout_load is 0.0.
+Reading OpenROAD database at '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/34-openroad-detailedplacement/tiny_cnn_top.odb'…
++ read_db /root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/34-openroad-detailedplacement/tiny_cnn_top.odb
+[WARNING ORD-2056] The following 18 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
++ read_current_sdc 
+Reading design constraints file at '/nix/store/ac8070k1xr5cq5q98gfp8gsi4pm69dqa-python3.13-librelane-3.1.0.dev8/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
++ read_sdc /nix/store/ac8070k1xr5cq5q98gfp8gsi4pm69dqa-python3.13-librelane-3.1.0.dev8/lib/python3.13/site-packages/librelane/scripts/base.sdc
+[INFO] Using clock clk
+[INFO] Setting output delay to: 9.0
+[INFO] Setting input delay to: 9.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.15
+[INFO] Setting timing derate to: 5.0%
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Mon Dec 14 20:54:34 2026
+###############################################################################
+current_design tiny_cnn_top
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name clk -period 45.0000 [get_ports {clk}]
+set_clock_transition 0.1500 [get_clocks {clk}]
+set_clock_uncertainty 0.2500 clk
+set_propagated_clock [get_clocks {clk}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_in[0]}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_in[1]}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_in[2]}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_in[3]}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_in[4]}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_in[5]}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_in[6]}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_in[7]}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {pixel_valid}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {rst_n}]
+set_input_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {start}]
+set_output_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {class_out[0]}]
+set_output_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {class_out[1]}]
+set_output_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {class_out[2]}]
+set_output_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {class_out[3]}]
+set_output_delay 9.0000 -clock [get_clocks {clk}] -add_delay [get_ports {done}]
+###############################################################################
+# Environment
+###############################################################################
+set_load -pin_load 0.0334 [get_ports {done}]
+set_load -pin_load 0.0334 [get_ports {class_out[3]}]
+set_load -pin_load 0.0334 [get_ports {class_out[2]}]
+set_load -pin_load 0.0334 [get_ports {class_out[1]}]
+set_load -pin_load 0.0334 [get_ports {class_out[0]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__clkinv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {clk}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_valid}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {rst_n}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {start}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_in[7]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_in[6]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_in[5]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_in[4]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_in[3]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_in[2]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_in[1]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {pixel_in[0]}]
+set_timing_derate -early 0.9500
+set_timing_derate -late 1.0500
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_transition 0.7500 [current_design]
+set_max_capacitance 0.2000 [current_design]
+set_max_fanout 10.0000 [current_design]
+%OL_END_REPORT
+[INFO] Configuring cts characterization…
++ configure_cts_characterization 
+[INFO] Performing clock tree synthesis…
+[INFO] Looking for the following net(s): clk
+[INFO] Running Clock Tree Synthesis…
++ clock_tree_synthesis -buf_list sky130_fd_sc_hd__clkbuf_1 sky130_fd_sc_hd__clkbuf_2 sky130_fd_sc_hd__clkbuf_4 sky130_fd_sc_hd__clkbuf_8 sky130_fd_sc_hd__clkbuf_16 -root_buf sky130_fd_sc_hd__clkbuf_16 -sink_clustering_enable -apply_ndr half
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_1
+                    sky130_fd_sc_hd__clkbuf_2
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 1078 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 5 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 1078.
+[INFO CTS-0060]  Register sinks will be clustered in groups of up to 10 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 10 and max clustering diameter of 232.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 111.
+[INFO CTS-0024]  Normalized sink region: [(1.60581, 8.47824), (55.804, 56.32)].
+[INFO CTS-0025]     Width:  54.1982.
+[INFO CTS-0026]     Height: 47.8418.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 56
+    Sub-region size: 27.0991 X 47.8418
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 28
+    Sub-region size: 27.0991 X 23.9209
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 14
+    Sub-region size: 13.5496 X 23.9209
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 7
+    Sub-region size: 13.5496 X 11.9604
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (4484.127 um) and max number of sinks is 10.
+[INFO CTS-0035]  Number of sinks covered: 111.
+[INFO CTS-0018]     Created 132 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 132 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:2, 7:18, 8:7, 9:5, 10:95..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 1095
+[INFO CTS-0100]  Leaf buffers 111
+[INFO CTS-0101]  Average sink wire length 1277.96 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Dummy loads inserted 17
+[INFO CTS-0500] Runtime: 14.46s
+[INFO] Repairing long wires on clock nets…
+[INFO RSZ-0058] Using max wire length 4484um.
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 596 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count        Area
+  Fill cell                               566     2124.54
+  Tap cell                               8407    10518.84
+  Buffer                                 1181     5016.06
+  Clock buffer                            145     3443.30
+  Timing Repair Buffer                   1541     9753.10
+  Inverter                                483     1812.99
+  Clock inverter                            4       45.04
+  Sequential cell                        1078    26977.12
+  Multi-Input combinational cell        11295    74320.03
+  Total                                 24700   134011.03
+Writing OpenROAD database to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.odb'…
+Writing netlist to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.nl.v'…
+Writing powered netlist to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.pnl.v'…
+Writing layout to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.def'…
+Writing timing constraints to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.sdc'…
+[INFO] Legalizing…
++ detailed_placement -max_displacement  500 100 
+[INFO DPL-0006] Core area: 593454.17 um^2
+[INFO DPL-0007] Movable instances area: 121367.65 um^2
+[INFO DPL-0008] Fixed instances area within core: 12643.38 um^2
+[INFO DPL-0009] Utilization: 22.6%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 24700 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         41 |         9 |        32
+        1 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 1.
+[INFO DPL-0500] Runtime: 0.16s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                2707
+total displacement      12916.5 u
+average displacement        0.5 u
+max displacement           12.4 u
+original HPWL          643038.5 u
+legalized HPWL         649501.3 u
+delta HPWL                    1 %
+
+[INFO DPL-0020] Mirrored 5353 instances
+[INFO DPL-0021] HPWL before          649501.3 u
+[INFO DPL-0022] HPWL after           642924.0 u
+[INFO DPL-0023] HPWL delta               -1.0 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count        Area
+  Fill cell                               566     2124.54
+  Tap cell                               8407    10518.84
+  Buffer                                 1181     5016.06
+  Clock buffer                            145     3443.30
+  Timing Repair Buffer                   1541     9753.10
+  Inverter                                483     1812.99
+  Clock inverter                            4       45.04
+  Sequential cell                        1078    26977.12
+  Multi-Input combinational cell        11295    74320.03
+  Total                                 24700   134011.03
+Writing OpenROAD database to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.odb'…
+Writing netlist to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.nl.v'…
+Writing powered netlist to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.pnl.v'…
+Writing layout to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.def'…
+Writing timing constraints to '/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/35-openroad-cts/tiny_cnn_top.sdc'…
+%OL_CREATE_REPORT cts.rpt
+Total number of Clock Roots: 1.
+Total number of Buffers Inserted: 132.
+Total number of Clock Subnets: 132.
+Total number of Sinks: 1078.
+Cells used:
+  sky130_fd_sc_hd__clkbuf_16: 132
+Dummys used:
+  sky130_fd_sc_hd__bufinv_16: 1
+  sky130_fd_sc_hd__clkbuf_1: 5
+  sky130_fd_sc_hd__clkbuf_8: 7
+  sky130_fd_sc_hd__clkbuf_16: 1
+  sky130_fd_sc_hd__clkinv_2: 3
+%OL_END_REPORT

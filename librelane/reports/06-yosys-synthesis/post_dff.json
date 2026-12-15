@@ -1,0 +1,65 @@
+{
+   "creator": "Yosys 0.70 (git sha1 28ba3cb926fe376fa05ebfc1b921747d011d4557, Release, Clang /nix/store/874j5xydsj6nr6i1zdrjvhln5gmxvvrr-clang-wrapper-21.1.8/bin/clang++ 21.1.8)",
+   "invocation": "stat -json -liberty /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -liberty /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib -liberty /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib -liberty /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib -liberty /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib -liberty /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib -liberty /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib -liberty /root/.ciel/ciel/sky130/versions/2fdf40d5736413bb321c31418462aefc17b919b8/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib ",
+   "modules": {
+      "\\tiny_cnn_top": {
+         "num_wires":         14310,
+         "num_wire_bits":     18291,
+         "num_pub_wires":     138,
+         "num_pub_wire_bits": 1635,
+         "num_ports":         7,
+         "num_port_bits":     17,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         16852,
+         "num_submodules":       0,
+         "area":              27027.171200,
+         "sequential_area":    27027.171200,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 702,
+            "$_AND_": 3681,
+            "$_MUX_": 2221,
+            "$_NAND_": 3642,
+            "$_NOR_": 207,
+            "$_NOT_": 204,
+            "$_ORNOT_": 918,
+            "$_OR_": 1399,
+            "$_XNOR_": 981,
+            "$_XOR_": 1817,
+            "sky130_fd_sc_hd__dfrtp_1": 1079,
+            "sky130_fd_sc_hd__dfstp_1": 1
+         }
+      }
+   },
+      "design": {
+         "num_wires":         14310,
+         "num_wire_bits":     18291,
+         "num_pub_wires":     138,
+         "num_pub_wire_bits": 1635,
+         "num_ports":         7,
+         "num_port_bits":     17,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         16852,
+         "num_submodules":       0,
+         "area":              27027.171200,
+         "sequential_area":    27027.171200,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 702,
+            "$_AND_": 3681,
+            "$_MUX_": 2221,
+            "$_NAND_": 3642,
+            "$_NOR_": 207,
+            "$_NOT_": 204,
+            "$_ORNOT_": 918,
+            "$_OR_": 1399,
+            "$_XNOR_": 981,
+            "$_XOR_": 1817,
+            "sky130_fd_sc_hd__dfrtp_1": 1079,
+            "sky130_fd_sc_hd__dfstp_1": 1
+         }
+      }
+}
+

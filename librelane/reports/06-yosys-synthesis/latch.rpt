@@ -1,0 +1,16 @@
+
+22. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tiny_cnn_top.$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$1104_DATA' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$1314'.
+No latch inferred for signal `\tiny_cnn_top.\best_cls' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$1214'.
+No latch inferred for signal `\tiny_cnn_top.\max_score' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$1214'.
+No latch inferred for signal `\tiny_cnn_top.\k' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$1214'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[0]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[1]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[2]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[3]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[4]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[5]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[6]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[7]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[8]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[9]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$1213'.

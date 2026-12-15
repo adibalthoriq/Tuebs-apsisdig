@@ -1,0 +1,970 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.70 (git sha1 28ba3cb926fe376fa05ebfc1b921747d011d4557, Release, Clang /nix/store/874j5xydsj6nr6i1zdrjvhln5gmxvvrr-clang-wrapper-21.1.8/bin/clang++ 21.1.8)
+
+1. Executing Verilog-2005 frontend: /root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/tmp/3ba01e8075b74a5cb66db3e5498d485a.bb.v
+Parsing SystemVerilog input from `/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/tmp/3ba01e8075b74a5cb66db3e5498d485a.bb.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_20_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_40_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_60_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_80_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a222oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__conb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__diode_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fah_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcin_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcon_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__macro_sparecell'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probe_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probec_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_4'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/tmp/50ec95835f3f43f3a218804930962a52.bb.v
+Parsing SystemVerilog input from `/root/tiny_cnn_asic/librelane/runs/RUN_2026-12-14_20-52-36/tmp/50ec95835f3f43f3a218804930962a52.bb.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_io__analog_esd_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__analog_noesd_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__analog_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__com_bus_slice_10um'.
+Generating RTLIL representation for module `\sky130_ef_io__com_bus_slice_1um'.
+Generating RTLIL representation for module `\sky130_ef_io__com_bus_slice_20um'.
+Generating RTLIL representation for module `\sky130_ef_io__com_bus_slice_5um'.
+Generating RTLIL representation for module `\sky130_ef_io__connect_vcchib_vccd_and_vswitch_vddio_slice_20um'.
+Generating RTLIL representation for module `\sky130_ef_io__connect_vdda_vddio_and_vssa_vssio_slice_20um'.
+Generating RTLIL representation for module `\sky130_ef_io__corner_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__gpiov2_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__gpiov2_pad_wrapped'.
+Generating RTLIL representation for module `\sky130_ef_io__top_power_hvc'.
+Generating RTLIL representation for module `\sky130_ef_io__vccd_hvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vccd_lvc_clamped2_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vccd_lvc_clamped3_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vccd_lvc_clamped_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vccd_lvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vdda_hvc_clamped_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vdda_hvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vdda_lvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vddio_hvc_clamped_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vddio_hvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vddio_lvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssa_hvc_clamped_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssa_hvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssa_lvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssd_hvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssd_lvc_clamped2_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssd_lvc_clamped3_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssd_lvc_clamped_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssd_lvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssio_hvc_clamped_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssio_hvc_pad'.
+Generating RTLIL representation for module `\sky130_ef_io__vssio_lvc_pad'.
+Generating RTLIL representation for module `\sky130_fd_io__com_bus_slice'.
+Generating RTLIL representation for module `\sky130_fd_io__top_gpio_ovtv2'.
+Generating RTLIL representation for module `\sky130_fd_io__top_gpiov2'.
+Generating RTLIL representation for module `\sky130_fd_io__top_ground_hvc_wpad'.
+Generating RTLIL representation for module `\sky130_fd_io__top_ground_lvc_wpad'.
+Generating RTLIL representation for module `\sky130_fd_io__top_power_hvc_wpad'.
+Generating RTLIL representation for module `\sky130_fd_io__top_power_hvc_wpadv2'.
+Generating RTLIL representation for module `\sky130_fd_io__top_power_lvc_wpad'.
+Generating RTLIL representation for module `\sky130_fd_io__top_refgen'.
+Generating RTLIL representation for module `\sky130_fd_io__top_refgen_new'.
+Generating RTLIL representation for module `\sky130_fd_io__top_sio'.
+Generating RTLIL representation for module `\sky130_fd_io__top_sio_macro'.
+Generating RTLIL representation for module `\sky130_fd_io__top_xres4v2'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /root/tiny_cnn_asic/librelane/tiny_cnn_top.v
+Parsing SystemVerilog input from `/root/tiny_cnn_asic/librelane/tiny_cnn_top.v' to AST representation.
+Storing AST representation for module `$abstract\tiny_cnn_top'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+5. Executing AST frontend in derive mode using pre-parsed AST for module `\tiny_cnn_top'.
+Generating RTLIL representation for module `\tiny_cnn_top'.
+Warning: Replacing memory \fc_prod with list of registers. See /root/tiny_cnn_asic/librelane/tiny_cnn_top.v:159
+Warning: Replacing memory \fc_acc with list of registers. See /root/tiny_cnn_asic/librelane/tiny_cnn_top.v:158
+Warning: Replacing memory \pool_buf with list of registers. See /root/tiny_cnn_asic/librelane/tiny_cnn_top.v:156
+Warning: Replacing memory \line_buf with list of registers. See /root/tiny_cnn_asic/librelane/tiny_cnn_top.v:155
+Warning: Replacing memory \w_fc with list of registers. See /root/tiny_cnn_asic/librelane/tiny_cnn_top.v:99
+
+5.1. Analyzing design hierarchy..
+Top module:  \tiny_cnn_top
+
+5.2. Analyzing design hierarchy..
+Top module:  \tiny_cnn_top
+Removing unused module `$abstract\tiny_cnn_top'.
+Removed 1 unused modules.
+Renaming module tiny_cnn_top to tiny_cnn_top.
+
+6. Executing PROC pass (convert processes to netlists).
+
+6.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$221 in module tiny_cnn_top.
+Removed 5 dead cases from process $proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131 in module tiny_cnn_top.
+Marked 16 switch rules as full_case in process $proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131 in module tiny_cnn_top.
+Marked 9 switch rules as full_case in process $proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$121 in module tiny_cnn_top.
+Marked 1 switch rules as full_case in process $proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120 in module tiny_cnn_top.
+Removed a total of 5 dead cases.
+
+6.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 2 redundant assignments.
+Promoted 23 assignments to connections.
+
+6.4. Executing PROC_INIT pass (extract init attributes).
+
+6.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+
+6.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~26 debug messages>
+
+6.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$221'.
+     1/1: $1$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$11_DATA[11:0]$223
+Creating decoders for process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+     1/133: $7\i[31:0]
+     2/133: $6\i[31:0]
+     3/133: $5\i[31:0]
+     4/133: $4\i[31:0]
+     5/133: $4$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_ADDR[4:0]$171
+     6/133: $4$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_DATA[11:0]$172
+     7/133: $4$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_DATA[11:0]$169
+     8/133: $4$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_ADDR[4:0]$167
+     9/133: $4$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_DATA[11:0]$168
+    10/133: $4$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_DATA[11:0]$165
+    11/133: $3$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_DATA[11:0]$164
+    12/133: $3$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_ADDR[4:0]$163
+    13/133: $3$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_DATA[11:0]$162
+    14/133: $3$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_ADDR[4:0]$161
+    15/133: $3$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_DATA[11:0]$160
+    16/133: $3$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_ADDR[4:0]$159
+    17/133: $3$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_DATA[11:0]$158
+    18/133: $3$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_ADDR[4:0]$157
+    19/133: $3\i[31:0]
+    20/133: $2\i[31:0]
+    21/133: $2$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_DATA[11:0]$156
+    22/133: $2$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_ADDR[4:0]$155
+    23/133: $2$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_DATA[11:0]$154
+    24/133: $2$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_ADDR[4:0]$153
+    25/133: $2$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_DATA[11:0]$152
+    26/133: $2$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_ADDR[4:0]$151
+    27/133: $2$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_DATA[11:0]$150
+    28/133: $2$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_ADDR[4:0]$149
+    29/133: $1$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_DATA[11:0]$148
+    30/133: $1$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_ADDR[4:0]$147
+    31/133: $1$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_DATA[11:0]$146
+    32/133: $1$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_ADDR[4:0]$145
+    33/133: $1$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_DATA[11:0]$144
+    34/133: $1$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_ADDR[4:0]$143
+    35/133: $1$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_DATA[11:0]$142
+    36/133: $1$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_ADDR[4:0]$141
+    37/133: $1\i[31:0]
+    38/133: $0\s0_en[0:0]
+    39/133: $0\done[0:0]
+    40/133: $0\fc_prod[9][19:0]
+    41/133: $0\fc_prod[8][19:0]
+    42/133: $0\fc_prod[7][19:0]
+    43/133: $0\fc_prod[6][19:0]
+    44/133: $0\fc_prod[5][19:0]
+    45/133: $0\fc_prod[4][19:0]
+    46/133: $0\fc_prod[3][19:0]
+    47/133: $0\fc_prod[2][19:0]
+    48/133: $0\fc_prod[1][19:0]
+    49/133: $0\fc_prod[0][19:0]
+    50/133: $0\fc_acc[9][23:0]
+    51/133: $0\fc_acc[8][23:0]
+    52/133: $0\fc_acc[7][23:0]
+    53/133: $0\fc_acc[6][23:0]
+    54/133: $0\fc_acc[5][23:0]
+    55/133: $0\fc_acc[4][23:0]
+    56/133: $0\fc_acc[3][23:0]
+    57/133: $0\fc_acc[2][23:0]
+    58/133: $0\fc_acc[1][23:0]
+    59/133: $0\fc_acc[0][23:0]
+    60/133: $0\pool_buf[17][11:0]
+    61/133: $0\pool_buf[16][11:0]
+    62/133: $0\pool_buf[15][11:0]
+    63/133: $0\pool_buf[14][11:0]
+    64/133: $0\pool_buf[13][11:0]
+    65/133: $0\pool_buf[12][11:0]
+    66/133: $0\pool_buf[11][11:0]
+    67/133: $0\pool_buf[10][11:0]
+    68/133: $0\pool_buf[9][11:0]
+    69/133: $0\pool_buf[8][11:0]
+    70/133: $0\pool_buf[7][11:0]
+    71/133: $0\pool_buf[6][11:0]
+    72/133: $0\pool_buf[5][11:0]
+    73/133: $0\pool_buf[4][11:0]
+    74/133: $0\pool_buf[3][11:0]
+    75/133: $0\pool_buf[2][11:0]
+    76/133: $0\pool_buf[1][11:0]
+    77/133: $0\pool_buf[0][11:0]
+    78/133: $0\line_buf[18][8:0]
+    79/133: $0\line_buf[17][8:0]
+    80/133: $0\line_buf[16][8:0]
+    81/133: $0\line_buf[15][8:0]
+    82/133: $0\line_buf[14][8:0]
+    83/133: $0\line_buf[13][8:0]
+    84/133: $0\line_buf[12][8:0]
+    85/133: $0\line_buf[11][8:0]
+    86/133: $0\line_buf[10][8:0]
+    87/133: $0\line_buf[9][8:0]
+    88/133: $0\line_buf[8][8:0]
+    89/133: $0\line_buf[7][8:0]
+    90/133: $0\line_buf[6][8:0]
+    91/133: $0\line_buf[5][8:0]
+    92/133: $0\line_buf[4][8:0]
+    93/133: $0\line_buf[3][8:0]
+    94/133: $0\line_buf[2][8:0]
+    95/133: $0\line_buf[1][8:0]
+    96/133: $0\line_buf[0][8:0]
+    97/133: $0\relu_f1_reg[11:0]
+    98/133: $0\relu_f0_reg[11:0]
+    99/133: $0\f1_m8[17:0]
+   100/133: $0\f1_m7[17:0]
+   101/133: $0\f1_m6[17:0]
+   102/133: $0\f1_m5[17:0]
+   103/133: $0\f1_m4[17:0]
+   104/133: $0\f1_m3[17:0]
+   105/133: $0\f1_m2[17:0]
+   106/133: $0\f1_m1[17:0]
+   107/133: $0\f1_m0[17:0]
+   108/133: $0\f0_m8[17:0]
+   109/133: $0\f0_m7[17:0]
+   110/133: $0\f0_m6[17:0]
+   111/133: $0\f0_m5[17:0]
+   112/133: $0\f0_m4[17:0]
+   113/133: $0\f0_m3[17:0]
+   114/133: $0\f0_m2[17:0]
+   115/133: $0\f0_m1[17:0]
+   116/133: $0\f0_m0[17:0]
+   117/133: $0\fc_pipe_valid[0:0]
+   118/133: $0\fc_cnt[4:0]
+   119/133: $0\s2_fdone[0:0]
+   120/133: $0\s1_fdone[0:0]
+   121/133: $0\s0_fdone[0:0]
+   122/133: $0\s2_en[0:0]
+   123/133: $0\s1_en[0:0]
+   124/133: $0\s2_c[2:0]
+   125/133: $0\s1_c[2:0]
+   126/133: $0\s0_c[2:0]
+   127/133: $0\s2_r[2:0]
+   128/133: $0\s1_r[2:0]
+   129/133: $0\s0_r[2:0]
+   130/133: $0\cur_c[2:0]
+   131/133: $0\cur_r[2:0]
+   132/133: $0\state[2:0]
+   133/133: $0\class_out[3:0]
+Creating decoders for process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$121'.
+     1/18: $9\best_cls[3:0]
+     2/18: $9\max_score[23:0]
+     3/18: $8\best_cls[3:0]
+     4/18: $8\max_score[23:0]
+     5/18: $7\best_cls[3:0]
+     6/18: $7\max_score[23:0]
+     7/18: $6\best_cls[3:0]
+     8/18: $6\max_score[23:0]
+     9/18: $5\best_cls[3:0]
+    10/18: $5\max_score[23:0]
+    11/18: $4\best_cls[3:0]
+    12/18: $4\max_score[23:0]
+    13/18: $3\best_cls[3:0]
+    14/18: $3\max_score[23:0]
+    15/18: $2\best_cls[3:0]
+    16/18: $2\max_score[23:0]
+    17/18: $1\best_cls[3:0]
+    18/18: $1\max_score[23:0]
+Creating decoders for process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+     1/1: { $1\w_fc[9][7:0] $1\w_fc[8][7:0] $1\w_fc[7][7:0] $1\w_fc[6][7:0] $1\w_fc[5][7:0] $1\w_fc[4][7:0] $1\w_fc[3][7:0] $1\w_fc[2][7:0] $1\w_fc[1][7:0] $1\w_fc[0][7:0] }
+
+6.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tiny_cnn_top.$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$11_DATA' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$221'.
+No latch inferred for signal `\tiny_cnn_top.\best_cls' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$121'.
+No latch inferred for signal `\tiny_cnn_top.\max_score' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$121'.
+No latch inferred for signal `\tiny_cnn_top.\k' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$121'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[0]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[1]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[2]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[3]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[4]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[5]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[6]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[7]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[8]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+No latch inferred for signal `\tiny_cnn_top.\w_fc[9]' from process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+
+6.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\tiny_cnn_top.\i' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2202' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\class_out' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2207' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\done' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2212' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\state' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2217' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\cur_r' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2222' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\cur_c' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2227' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s0_r' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2232' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s1_r' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2237' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s2_r' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2242' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s0_c' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2247' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s1_c' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2252' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s2_c' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2257' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s0_en' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2262' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s1_en' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2267' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s2_en' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2272' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s0_fdone' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2277' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s1_fdone' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2282' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\s2_fdone' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2287' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_cnt' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2292' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_pipe_valid' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2297' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m0' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2302' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m1' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2307' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m2' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2312' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m3' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2317' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m4' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2322' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m5' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2327' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m6' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2332' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m7' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2337' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f0_m8' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2342' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m0' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2347' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m1' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2352' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m2' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2357' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m3' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2362' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m4' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2367' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m5' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2372' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m6' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2377' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m7' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2382' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\f1_m8' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2387' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\relu_f0_reg' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2392' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\relu_f1_reg' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2397' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[0]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2402' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[1]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2407' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[2]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2412' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[3]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2417' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[4]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2422' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[5]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2427' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[6]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2432' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[7]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2437' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[8]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2442' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[9]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2447' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[10]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2452' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[11]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2457' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[12]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2462' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[13]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2467' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[14]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2472' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[15]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2477' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[16]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2482' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[17]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2487' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\line_buf[18]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2492' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[0]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2497' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[1]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2502' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[2]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2507' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[3]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2512' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[4]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2517' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[5]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2522' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[6]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2527' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[7]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2532' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[8]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2537' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[9]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2542' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[10]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2547' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[11]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2552' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[12]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2557' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[13]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2562' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[14]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2567' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[15]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2572' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[16]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2577' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\pool_buf[17]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2582' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[0]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2587' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[1]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2592' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[2]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2597' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[3]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2602' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[4]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2607' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[5]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2612' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[6]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2617' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[7]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2622' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[8]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2627' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_acc[9]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2632' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[0]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2637' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[1]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2642' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[2]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2647' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[3]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2652' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[4]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2657' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[5]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2662' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[6]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2667' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[7]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2672' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[8]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2677' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.\fc_prod[9]' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2682' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_ADDR' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2687' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:207$12_DATA' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2692' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_ADDR' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2697' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:208$13_DATA' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2702' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_ADDR' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2707' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.$mem2reg_rd$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:209$14_DATA' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2712' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_ADDR' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2717' with positive edge clock and positive level reset.
+Creating register for signal `\tiny_cnn_top.$mem2reg_wr$\pool_buf$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:210$15_DATA' using process `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+  created $adff cell `$procdff$2722' with positive edge clock and positive level reset.
+
+6.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$221'.
+Removing empty process `tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:93$221'.
+Found and cleaned up 16 empty switches in `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+Removing empty process `tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:138$131'.
+Found and cleaned up 9 empty switches in `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$121'.
+Removing empty process `tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:126$121'.
+Found and cleaned up 1 empty switch in `\tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+Removing empty process `tiny_cnn_top.$proc$/root/tiny_cnn_asic/librelane/tiny_cnn_top.v:97$120'.
+Cleaned up 27 empty switches.
+
+6.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tiny_cnn_top.
+<suppressed ~290 debug messages>
+
+7. Executing FLATTEN pass (flatten design).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tiny_cnn_top..
+Removed 192 unused cells and 753 unused wires.
+<suppressed ~205 debug messages>
